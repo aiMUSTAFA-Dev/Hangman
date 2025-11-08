@@ -1,0 +1,2 @@
+# Hangman
+Fun Game
